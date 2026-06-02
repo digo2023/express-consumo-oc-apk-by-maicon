@@ -1,0 +1,10 @@
+kivy==2.3.0
+plyer
+pdfplumber==0.11.4
+pdfminer.six
+pandas==2.2.2
+numpy
+openpyxl==3.1.5
+reportlab==4.2.2
+Pillow==10.4.0
+pyjnius

@@ -1,0 +1,20 @@
+cd /storage/emulated/0/Download
+unzip express_consumo_oc_apk_by_maicon.zip -d .
+cd express_consumo_oc_apk_by_maicon
+
+pkg update -y && pkg upgrade -y
+pkg install git gh unzip python -y
+
+git config --global --add safe.directory /storage/emulated/0/Download/express_consumo_oc_apk_by_maicon
+git config --global user.name "Maicon Rodrigo Pimentel"
+git config --global user.email "digomaicon2023@gmail.com"
+
+gh auth login
+
+git init
+git branch -M main
+git add .
+git commit -m "App Express Consumo OC APK By Maicon"
+
+REPO="express-consumo-oc-apk-by-maicon"
+gh repo create "$REPO" --public --source=. --remote=origin --push
